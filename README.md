@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.instagram.com/i_aditya_30"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-A91E4B?style=for-the-badge&logo=instagram&logoColor=white"></a>
   <a href="https://github.com/Adi3042?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/Browse_Repositories-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://leetcode.com/u/Adi3042/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-9C4612?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white"></a>
   <a href="mailto:aditya30042002yadav@gmail.com"><img alt="Email Aditya" src="https://img.shields.io/badge/Email_Me-A84312?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
