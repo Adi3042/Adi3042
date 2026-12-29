@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://aditya-yadav-portfolio.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Explore_Portfolio-047857?style=for-the-badge&logo=firefoxbrowser&logoColor=white"></a>
+  <a href="https://www.instagram.com/i_aditya_30"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white"></a>
   <a href="https://github.com/Adi3042?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/Browse_Repositories-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="mailto:aditya30042002yadav@gmail.com"><img alt="Email Aditya" src="https://img.shields.io/badge/Email_Me-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
@@ -34,8 +34,4 @@
 
 ## Current focus
 
-I’m pursuing an **M.Tech in Computer Science** and exploring retrieval-augmented generation (RAG) and agent workflows with LangGraph. I’m also revisiting my plant disease classifier to improve the experience from image upload to prediction.
-
-<p align="center">
-  <a href="https://www.instagram.com/i_aditya_30">Instagram</a>
-</p>
+I’m pursuing an **M.Tech in Computer Science** and exploring retrieval-augmented generation (RAG) and agent workflows with LangGraph.
