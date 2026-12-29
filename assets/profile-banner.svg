@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+<title id="title">Aditya Yadav</title>
+<desc id="desc">A floating isometric cube in mint, blue, and violet against a midnight grid.</desc>
+<defs>
+  <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101b34"/><stop offset="1" stop-color="#080e1e"/></linearGradient>
+  <linearGradient id="name" x2="1" y2="0"><stop stop-color="#f2fffb"/><stop offset="1" stop-color="#80edda"/></linearGradient>
+  <linearGradient id="top" x2="1" y2="1"><stop stop-color="#a7ffeb"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+  <linearGradient id="left" x2="1" y2="1"><stop stop-color="#12847d"/><stop offset="1" stop-color="#124371"/></linearGradient>
+  <linearGradient id="right" x2="1" y2="1"><stop stop-color="#647aff"/><stop offset="1" stop-color="#342178"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#6659ff" stop-opacity=".44"/><stop offset="1" stop-color="#6659ff" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#91aafa" stroke-opacity=".17"/></pattern>
+  <clipPath id="frame"><rect width="960" height="320" rx="24"/></clipPath>
+</defs>
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .cube { animation: float 5s ease-in-out infinite; }
+    .orbit { animation: drift 12s linear infinite; }
+  }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-13px); } }
+  @keyframes drift { to { stroke-dashoffset: -120; } }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="960" height="320" fill="url(#background)"/>
+  <ellipse cx="736" cy="147" rx="242" ry="220" fill="url(#halo)"/>
+  <rect x="504" width="456" height="320" fill="url(#grid)"/>
+  <path d="M55 104h69" stroke="#6ef3d7" stroke-width="4" stroke-linecap="round"/>
+  <text x="55" y="177" fill="url(#name)" font-size="69" font-weight="750" font-family="system-ui, sans-serif">Aditya Yadav</text>
+  <text x="59" y="222" fill="#c5cfed" font-size="22" font-family="system-ui, sans-serif">Python · Applied ML · Generative AI</text>
+  <g fill="none" transform="rotate(-17 742 171)">
+    <ellipse cx="742" cy="171" rx="156" ry="59" stroke="#94a9fc" stroke-opacity=".35"/>
+    <ellipse class="orbit" cx="742" cy="171" rx="168" ry="68" stroke="#8dfae9" stroke-opacity=".68" stroke-dasharray="4 8"/>
+    <circle cx="898" cy="171" r="5" fill="#a6fff1"/>
+    <circle cx="586" cy="171" r="4" fill="#a69bff"/>
+  </g>
+  <ellipse cx="740" cy="265" rx="82" ry="14" fill="#05081b" opacity=".62"/>
+  <g class="cube" stroke-linejoin="round" stroke-width="1.5">
+    <path d="M740 59 833 110 740 162 647 110Z" fill="url(#top)" stroke="#b2ffed"/>
+    <path d="M647 110 740 162 740 250 647 197Z" fill="url(#left)" stroke="#67dfd8"/>
+    <path d="M740 162 833 110 833 197 740 250Z" fill="url(#right)" stroke="#a8b0ff"/>
+    <path d="M740 79 797 110 740 142 683 110Z" fill="none" stroke="#135952" opacity=".55"/>
+    <path d="M668 148 718 177M668 164 718 193M668 180 704 201" fill="none" stroke="#abfff1" opacity=".65"/>
+    <path d="M765 179 809 154 809 187 765 212Z" fill="none" stroke="#d6d6ff" opacity=".7"/>
+    <circle cx="784" cy="184" r="4" fill="#dcfff9" stroke="none"/>
+  </g>
+  <rect x=".5" y=".5" width="959" height="319" rx="23.5" fill="none" stroke="#7688c2" stroke-opacity=".55"/>
+</g>
+</svg>
