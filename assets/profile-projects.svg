@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="260" viewBox="0 0 850 260">
+<defs>
+<linearGradient id="edge"><stop stop-color="#ff496e"/><stop offset=".55" stop-color="#e53240"/><stop offset="1" stop-color="#ffc456"/></linearGradient>
+<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#0c0a0d"/><stop offset="1" stop-color="#231017"/></linearGradient>
+<pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#ffe7bb" opacity=".18"/></pattern>
+</defs>
+<rect x="1" y="1" width="848" height="258" rx="19" fill="url(#surface)" stroke="url(#edge)" stroke-width="2"/>
+<rect x="2" y="2" width="846" height="256" rx="18" fill="url(#dots)"/>
+<g font-family="system-ui, sans-serif"><text x="30" y="47" fill="#ff648b" font-size="31" font-weight="700">Featured projects</text><path d="M30 57h83" stroke="#f45d52" stroke-width="2"/><rect x="30" y="76" width="388" height="71" rx="12" fill="#160e14" stroke="#ab3a50"/><circle cx="52" cy="98" r="4" fill="#ff6b8c"/><text x="66" y="106" fill="#fff5eb" font-size="22" font-weight="650">Plant Disease Detection</text><text x="66" y="130" fill="#ff6b8c" font-size="17">TensorFlow Lite / Flask</text><rect x="432" y="76" width="388" height="71" rx="12" fill="#160e14" stroke="#ab3a50"/><circle cx="454" cy="98" r="4" fill="#ffc35d"/><text x="468" y="106" fill="#fff5eb" font-size="22" font-weight="650">AI Coding Assistant</text><text x="468" y="130" fill="#ffc35d" font-size="17">Python / Streamlit / LangChain</text><rect x="30" y="159" width="388" height="71" rx="12" fill="#160e14" stroke="#ab3a50"/><circle cx="52" cy="181" r="4" fill="#ff9058"/><text x="66" y="189" fill="#fff5eb" font-size="22" font-weight="650">Chest X-Ray Classification</text><text x="66" y="213" fill="#ff9058" font-size="17">Python / OpenCV / CNNs</text><rect x="432" y="159" width="388" height="71" rx="12" fill="#160e14" stroke="#ab3a50"/><circle cx="454" cy="181" r="4" fill="#ff6b8c"/><text x="468" y="189" fill="#fff5eb" font-size="22" font-weight="650">Diamond Price Prediction</text><text x="468" y="213" fill="#ff6b8c" font-size="17">Python / Flask / scikit-learn</text></g>
+</svg>
