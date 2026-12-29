@@ -1,80 +1,41 @@
-<h1 align="center"> Hi there 👋,<br> I'm Aditya Yadav! </h1>
+<h1 align="center">Aditya Yadav</h1>
+
+<p align="center"><strong>Python Developer · Applied ML · Generative AI</strong></p>
 
 <p align="center">
-
-  <a href="https://www.instagram.com/i_aditya_30" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@i_aditya_30-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-
-  <a href="mailto:aditya30042002yadav@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  I build Python apps that bring machine learning and language models into usable interfaces.
 </p>
-
-
-
----
 
 <p align="center">
-  <em>I'm Aditya, a tech enthusiast passionate about data analysis, programming, and building solutions that solve real-world problems. </em>
+  <a href="https://aditya-yadav-portfolio.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Explore_Portfolio-047857?style=for-the-badge&logo=firefoxbrowser&logoColor=white"></a>
+  <a href="https://github.com/Adi3042?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/Browse_Repositories-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="mailto:aditya30042002yadav@gmail.com"><img alt="Email Aditya" src="https://img.shields.io/badge/Email_Me-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
 
-<img align="right" alt="img" src="https://github.com/FernandoRoldan93/FernandoRoldan93/blob/master/cover_image.jpg" width="40%" height="auto" />
+## Featured projects
 
-### 👨‍💻 &nbsp;**About Me**
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Plant Disease Detection](https://github.com/Adi3042/Plant_Disease_Detection_and_Cure_Recommendation) | Predicts plant diseases from leaf images and shows care recommendations through a web interface. | TensorFlow Lite · Flask |
+| [AI Coding Assistant](https://github.com/Adi3042/Coding-Assistant) | Answers coding questions in a chat interface with conversation memory and support for Gemini and local Ollama models. | Python · Streamlit · LangChain |
+| [Chest X-Ray Classification](https://github.com/Adi3042/Chest-X-Ray-Disease_Detection_using_CNN) | Explores CNN-based classification of chest X-ray images. | Python · OpenCV · CNNs |
+| [Diamond Price Prediction](https://github.com/Adi3042/Diamond-Price-Prediction) | Estimates diamond prices from attributes such as carat, cut, color, and clarity. | Python · Flask · scikit-learn |
 
-- 📊 Interested in Data Science, Machine Learning, and Data Visualization.
-- 💻 Hands-on with Python, Power BI, Tableau, and open-source projects.
-- 🚀 Always learning new technologies and improving my skills.
+## Toolkit
 
----
+| Area | Tools |
+| --- | --- |
+| **Apps & APIs** | ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-24292F?style=flat-square&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-B91C1C?style=flat-square&logo=streamlit&logoColor=white) |
+| **Machine learning** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-AD4E00?style=flat-square&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-155E75?style=flat-square&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-301C70?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-1D4ED8?style=flat-square&logo=numpy&logoColor=white) |
+| **Generative AI** | ![LangChain](https://img.shields.io/badge/LangChain-115E59?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-115E59?style=flat-square&logo=langgraph&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-24292F?style=flat-square&logo=ollama&logoColor=white) |
+| **Databases & dev tools** | ![MySQL](https://img.shields.io/badge/MySQL-155E75?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-166534?style=flat-square&logo=mongodb&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-24292F?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-A93419?style=flat-square&logo=git&logoColor=white) |
 
-### 🛠 &nbsp;**Tech Stack**
-<p>
-	
-- 🌐 &nbsp;**Frontend Development:**
-  ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
+## Current focus
 
-- 🗄 &nbsp;**Database Technologies:**
-  ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
-  ![MongoDB](https://img.shields.io/badge/-MongoDB-333333?style=flat&logo=mongodb)
+I’m pursuing an **M.Tech in Computer Science** and exploring retrieval-augmented generation (RAG) and agent workflows with LangGraph. I’m also revisiting my plant disease classifier to improve the experience from image upload to prediction.
 
-  <img width="41.5%" align="right" src="https://github-readme-stats.vercel.app/api?username=Adi3042&theme=buefy&show_icons=true&hide_border=true" />
-
-  
-- 💻 &nbsp;**Languages:**
-  ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-  ![R](https://img.shields.io/badge/-R-333333?style=flat&logo=r)
-  ![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=java)
-  ![Shell Scripting](https://img.shields.io/badge/-Shell_Scripting-333333?style=flat&logo=gnu-bash)
-  ![C](https://img.shields.io/badge/-C-333333?style=flat&logo=c)
-
-- ⚡ &nbsp;**Big Data & NLP:**
-  ![Big Data](https://img.shields.io/badge/-Big_Data-333333?style=flat)
-  ![Hadoop](https://img.shields.io/badge/-Hadoop-333333?style=flat&logo=apache-hadoop)
-  ![Apache Spark](https://img.shields.io/badge/-Apache_Spark-333333?style=flat&logo=apache-spark)
-  ![NLP](https://img.shields.io/badge/-NLP-333333?style=flat)
-
-- 🔧 &nbsp;**Technologies:**
-  ![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=docker)
-  ![AWS](https://img.shields.io/badge/-AWS-333333?style=flat&logo=amazon-aws)
-  ![Azure](https://img.shields.io/badge/-Azure-333333?style=flat&logo=microsoft-azure)
-  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-  ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-  
-- 📊 &nbsp;**Data Visualization & Analysis:**
-  ![Power BI](https://img.shields.io/badge/-PowerBI-333333?style=flat&logo=powerbi)
-  ![Tableau](https://img.shields.io/badge/-Tableau-333333?style=flat&logo=tableau)
-  ![Seaborn](https://img.shields.io/badge/-Seaborn-333333?style=flat&logo=seaborn)
-  ![Numpy](https://img.shields.io/badge/-Numpy-333333?style=flat&logo=numpy)
-  ![Matplotlib](https://img.shields.io/badge/-Matplotlib-333333?style=flat&logo=matplotlib)
-  ![Plotly](https://img.shields.io/badge/-Plotly-333333?style=flat&logo=plotly)
-  ![Scikit-learn](https://img.shields.io/badge/-Scikit_Learn-333333?style=flat&logo=scikit-learn)
-
+<p align="center">
+  <a href="https://www.instagram.com/i_aditya_30">Instagram</a>
 </p>
-<br />
-
----
